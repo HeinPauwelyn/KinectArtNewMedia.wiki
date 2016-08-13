@@ -107,7 +107,7 @@ protected Boolean checkIfPointInUser(SimpleOpenNI context, int x, int y) {
 }
 ```
 
-- Met de method `move` laat de lijnen bewegen volgens de vooraf ingestelde `x` en `y`direction. Indien er 1 van de punten buiten de persoon is, begint de fade out die de opacity doet verminderen. Indien de opacity 0 is, wordt de lijn verwijderd uit de repository.
+Met de method `move` laat de lijnen bewegen volgens de vooraf ingestelde `x` en `y`direction. Indien er 1 van de punten buiten de persoon is, begint de fade out die de opacity doet verminderen. Indien de opacity 0 is, wordt de lijn verwijderd uit de repository.
 
 ## Klasse `LineRepo`
 Deze klasse is louter voor het bijhouden van alle lijnen in een arraylist. Voor het verwijderen
