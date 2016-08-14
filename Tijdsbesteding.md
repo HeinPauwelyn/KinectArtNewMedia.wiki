@@ -1,4 +1,4 @@
-Datum  | Hein Pauwelyn    | Jonas Vanhecke
+Datum  | [@HeinPauwelyn](https://github.com/HeinPauwelyn/)    | [@JonasVanhecke](https://github.com/JonasVanhecke)
 ------ | ---------------- | ---------------
 10/03  | Onderzoekswerk<br/>15:45 - 16:00 | Onderzoekswerk<br/>15:45 - 16:00
 14/03  | Onderzoekswerk + Programmeren<br/>11:30 - 14:30 | Onderzoekswerk + Programmeren<br/>10:30 - 14:30
