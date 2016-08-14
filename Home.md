@@ -1,6 +1,6 @@
 Deze wiki bevat:
 
-- [De opgave](https://github.com/HeinPauwelyn/KinectArtNewMedia/wiki/Oefening)
+- [De opgave](https://github.com/HeinPauwelyn/KinectArtNewMedia/wiki/Opgave)
 - [Het onderzoeksdocument](https://github.com/HeinPauwelyn/KinectArtNewMedia/wiki/Onderzoeksdocument)
 - [De oefening](https://github.com/HeinPauwelyn/KinectArtNewMedia/wiki/Oefening)
 - [Tijdsbesteding](https://github.com/HeinPauwelyn/KinectArtNewMedia/wiki/Tijdsbesteding)
